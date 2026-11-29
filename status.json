@@ -1,7 +1,7 @@
 {
   "build": "d5464b412e",
-  "updated_at": "2026-11-30T06:07:29.935908+11:00",
-  "updated_label": "Mon 30 Nov 2026, 6:07am AEDT",
+  "updated_at": "2026-11-30T06:09:45.592697+11:00",
+  "updated_label": "Mon 30 Nov 2026, 6:09am AEDT",
   "timezone": "Australia/Sydney",
   "scout": {
     "on_duty": false,
@@ -691,7 +691,7 @@
       {
         "name": "Scout",
         "kind": "scout",
-        "what": "Sweeping platforms",
+        "what": "Overnight pause",
         "since": "",
         "detail": "",
         "next_at": ""
@@ -699,15 +699,15 @@
     ],
     "events": [
       {
+        "at": "2026-11-30T06:08:06.915675+11:00",
+        "hunt": "Scout",
+        "what": "scout sweep done",
+        "t": "6:08am"
+      },
+      {
         "at": "2026-11-30T06:07:04.590961+11:00",
         "hunt": "Scout",
         "what": "queue re-ranked",
-        "t": "6:07am"
-      },
-      {
-        "at": "2026-11-30T06:07:04.526955+11:00",
-        "hunt": "Scout",
-        "what": "scout sweep done",
         "t": "6:07am"
       },
       {
@@ -748,8 +748,8 @@
       }
     ],
     "box": {
-      "load": 0.8,
-      "load5": 2.4,
+      "load": 0.4,
+      "load5": 1.6,
       "cores": 8,
       "heavy_jobs": 0,
       "heavy_cap": 2
@@ -771,8 +771,8 @@
       "bugbounty.fyi",
       "X"
     ],
-    "last_sweep_at": "2026-11-30T06:07:00+11:00",
-    "last_sweep_label": "Mon 30 Nov, 6:07am AEDT",
+    "last_sweep_at": "2026-11-30T06:08:00+11:00",
+    "last_sweep_label": "Mon 30 Nov, 6:08am AEDT",
     "window": [
       7,
       23

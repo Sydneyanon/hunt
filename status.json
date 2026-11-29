@@ -1,7 +1,7 @@
 {
   "build": "d5464b412e",
-  "updated_at": "2026-11-26T05:10:50.781022+11:00",
-  "updated_label": "Thu 26 Nov 2026, 5:10am AEDT",
+  "updated_at": "2026-11-30T06:07:29.935908+11:00",
+  "updated_label": "Mon 30 Nov 2026, 6:07am AEDT",
   "timezone": "Australia/Sydney",
   "scout": {
     "on_duty": false,
@@ -246,7 +246,7 @@
       "open": null,
       "open_txt": "",
       "standing": false,
-      "url": "https://defender.guardianaudits.com/contests/01a163f6-7e22-76cf-af81-4b85feb9000e",
+      "url": "",
       "nsloc": null
     }
   ],
@@ -572,7 +572,7 @@
       "updated_label": "Thu 26 Nov 2026, 5:06am AEDT",
       "now": {
         "what": "Local fork test (Anvil)",
-        "since": "2026-11-26T03:46:22.680000+11:00",
+        "since": "2026-11-30T04:37:56.680000+11:00",
         "detail": ""
       },
       "gates": [
@@ -685,19 +685,31 @@
         "name": "BitGo",
         "kind": "running",
         "what": "Local fork test (Anvil)",
-        "since": "2026-11-26T03:46:22.680000+11:00",
+        "since": "2026-11-30T04:37:56.680000+11:00",
         "detail": ""
       },
       {
         "name": "Scout",
         "kind": "scout",
-        "what": "Overnight pause",
+        "what": "Sweeping platforms",
         "since": "",
         "detail": "",
         "next_at": ""
       }
     ],
     "events": [
+      {
+        "at": "2026-11-30T06:07:04.590961+11:00",
+        "hunt": "Scout",
+        "what": "queue re-ranked",
+        "t": "6:07am"
+      },
+      {
+        "at": "2026-11-30T06:07:04.526955+11:00",
+        "hunt": "Scout",
+        "what": "scout sweep done",
+        "t": "6:07am"
+      },
       {
         "at": "2026-11-23T11:21:21+11:00",
         "hunt": "BitGo",
@@ -708,12 +720,6 @@
         "at": "2026-11-23T11:05:32.931930+11:00",
         "hunt": "Scout",
         "what": "scout sweep done",
-        "t": "11:05am"
-      },
-      {
-        "at": "2026-11-23T11:05:08.476594+11:00",
-        "hunt": "Scout",
-        "what": "queue re-ranked",
         "t": "11:05am"
       },
       {
@@ -739,17 +745,11 @@
         "hunt": "BitGo",
         "what": "invariant run finished",
         "t": "10:39am"
-      },
-      {
-        "at": "2026-11-23T10:17:39+11:00",
-        "hunt": "BitGo",
-        "what": "static scan finished",
-        "t": "10:17am"
       }
     ],
     "box": {
-      "load": 2.1,
-      "load5": 3.0,
+      "load": 0.8,
+      "load5": 2.4,
       "cores": 8,
       "heavy_jobs": 0,
       "heavy_cap": 2
@@ -771,32 +771,32 @@
       "bugbounty.fyi",
       "X"
     ],
-    "last_sweep_at": "2026-11-23T11:05:00+11:00",
-    "last_sweep_label": "Mon 23 Nov, 11:05am AEDT",
+    "last_sweep_at": "2026-11-30T06:07:00+11:00",
+    "last_sweep_label": "Mon 30 Nov, 6:07am AEDT",
     "window": [
       7,
       23
     ],
     "newest": [
       {
-        "name": "StakedHypeEscrow",
-        "platform": "Guardian"
+        "name": "Nado",
+        "platform": "HackenProof"
       },
       {
-        "name": "Immutable",
+        "name": "Lista DAO",
         "platform": "Immunefi"
       },
       {
-        "name": "AAVE",
+        "name": "Osero SDK and Swap API",
+        "platform": "Sherlock bounty"
+      },
+      {
+        "name": "Optimism new scope 26 Nov",
         "platform": "Immunefi"
       },
       {
-        "name": "BENQI",
-        "platform": "Immunefi"
-      },
-      {
-        "name": "Sei",
-        "platform": "Immunefi"
+        "name": "RedStone Settle Smart Contra",
+        "platform": "HackenProof"
       }
     ],
     "next_in_line": [

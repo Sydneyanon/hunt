@@ -1,7 +1,7 @@
 {
   "build": "d5464b412e",
-  "updated_at": "2026-11-30T06:09:45.592697+11:00",
-  "updated_label": "Mon 30 Nov 2026, 6:09am AEDT",
+  "updated_at": "2026-11-30T06:10:19.190746+11:00",
+  "updated_label": "Mon 30 Nov 2026, 6:10am AEDT",
   "timezone": "Australia/Sydney",
   "scout": {
     "on_duty": false,
@@ -748,8 +748,8 @@
       }
     ],
     "box": {
-      "load": 0.4,
-      "load5": 1.6,
+      "load": 0.3,
+      "load5": 1.5,
       "cores": 8,
       "heavy_jobs": 0,
       "heavy_cap": 2
@@ -779,23 +779,23 @@
     ],
     "newest": [
       {
-        "name": "Nado",
-        "platform": "HackenProof"
-      },
-      {
-        "name": "Lista DAO",
+        "name": "Lido Lend",
         "platform": "Immunefi"
       },
       {
-        "name": "Osero SDK and Swap API",
-        "platform": "Sherlock bounty"
+        "name": "Morpho Midnight Adapter",
+        "platform": "Cantina competition"
+      },
+      {
+        "name": "RedStone Settle Smart Contra",
+        "platform": "HackenProof"
       },
       {
         "name": "Optimism new scope 26 Nov",
         "platform": "Immunefi"
       },
       {
-        "name": "RedStone Settle Smart Contra",
+        "name": "Nado",
         "platform": "HackenProof"
       }
     ],

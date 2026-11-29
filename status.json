@@ -1,7 +1,7 @@
 {
   "build": "d5464b412e",
-  "updated_at": "2026-11-30T06:12:35.618379+11:00",
-  "updated_label": "Mon 30 Nov 2026, 6:12am AEDT",
+  "updated_at": "2026-11-30T06:17:41.410383+11:00",
+  "updated_label": "Mon 30 Nov 2026, 6:17am AEDT",
   "timezone": "Australia/Sydney",
   "scout": {
     "on_duty": false,
@@ -748,8 +748,8 @@
       }
     ],
     "box": {
-      "load": 0.4,
-      "load5": 1.1,
+      "load": 0.3,
+      "load5": 0.7,
       "cores": 8,
       "heavy_jobs": 0,
       "heavy_cap": 2

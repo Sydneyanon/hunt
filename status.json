@@ -1,10 +1,10 @@
 {
   "build": "d5464b412e",
-  "updated_at": "2026-12-01T05:31:59.823202+11:00",
-  "updated_label": "Tue 1 Dec 2026, 5:31am AEDT",
+  "updated_at": "2026-12-01T08:19:09.069233+11:00",
+  "updated_label": "Tue 1 Dec 2026, 8:19am AEDT",
   "timezone": "Australia/Sydney",
   "scout": {
-    "on_duty": false,
+    "on_duty": true,
     "hours": "07:00–23:00 AEDT",
     "last_sweep_at": "2026-11-23T06:30:00+11:00",
     "last_sweep_label": "Mon 23 Nov 2026 06:30 AEDT",
@@ -572,7 +572,7 @@
       "updated_label": "Thu 26 Nov 2026, 5:06am AEDT",
       "now": {
         "what": "Local fork test (Anvil)",
-        "since": "2026-12-01T00:34:58.680000+11:00",
+        "since": "2026-12-01T03:17:01.680000+11:00",
         "detail": ""
       },
       "gates": [
@@ -639,8 +639,8 @@
   ],
   "chips": [
     {
-      "txt": "SCOUT OVERNIGHT PAUSE · RESUMES 07:00",
-      "kind": "queued"
+      "txt": "SCOUT ON DUTY",
+      "kind": "ok"
     },
     {
       "txt": "1 HUNT RUNNING",
@@ -662,7 +662,7 @@
     },
     {
       "name": "Scout",
-      "activity": "overnight pause · resumes 07:00"
+      "activity": "hourly sweep · ~20 platforms + X"
     }
   ],
   "live": {
@@ -685,13 +685,13 @@
         "name": "BitGo",
         "kind": "running",
         "what": "Local fork test (Anvil)",
-        "since": "2026-12-01T00:34:58.680000+11:00",
+        "since": "2026-12-01T03:17:01.680000+11:00",
         "detail": ""
       },
       {
         "name": "Scout",
         "kind": "scout",
-        "what": "Overnight pause",
+        "what": "Waiting for next sweep",
         "since": "",
         "detail": "",
         "next_at": ""
@@ -748,8 +748,8 @@
       }
     ],
     "box": {
-      "load": 0.0,
-      "load5": 0.2,
+      "load": 0.8,
+      "load5": 0.5,
       "cores": 8,
       "heavy_jobs": 0,
       "heavy_cap": 2

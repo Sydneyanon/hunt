@@ -1,7 +1,7 @@
 {
   "build": "d5464b412e",
-  "updated_at": "2026-11-30T11:16:19.124481+11:00",
-  "updated_label": "Mon 30 Nov 2026, 11:16am AEDT",
+  "updated_at": "2026-11-30T11:52:09.481320+11:00",
+  "updated_label": "Mon 30 Nov 2026, 11:52am AEDT",
   "timezone": "Australia/Sydney",
   "scout": {
     "on_duty": true,
@@ -572,7 +572,7 @@
       "updated_label": "Thu 26 Nov 2026, 5:06am AEDT",
       "now": {
         "what": "Local fork test (Anvil)",
-        "since": "2026-11-30T08:23:55.680000+11:00",
+        "since": "2026-11-30T08:54:40.680000+11:00",
         "detail": ""
       },
       "gates": [
@@ -685,7 +685,7 @@
         "name": "BitGo",
         "kind": "running",
         "what": "Local fork test (Anvil)",
-        "since": "2026-11-30T08:23:55.680000+11:00",
+        "since": "2026-11-30T08:54:40.680000+11:00",
         "detail": ""
       },
       {
@@ -748,8 +748,8 @@
       }
     ],
     "box": {
-      "load": 1.0,
-      "load5": 0.6,
+      "load": 2.1,
+      "load5": 1.7,
       "cores": 8,
       "heavy_jobs": 0,
       "heavy_cap": 2
